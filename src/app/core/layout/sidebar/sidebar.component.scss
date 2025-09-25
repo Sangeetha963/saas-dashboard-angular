@@ -1,0 +1,31 @@
+.sidebar {
+  width: 220px;
+  background: #283593;
+  color: white;
+  min-height: 100vh;
+  padding-top: 1rem;
+  transition: all 0.3s ease;
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.8rem 1rem;
+      cursor: pointer;
+      transition: background 0.2s;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      &.active {
+        background: rgba(255, 255, 255, 0.2);
+        border-left: 4px solid #ffeb3b;
+      }
+    }
+  }
+}
